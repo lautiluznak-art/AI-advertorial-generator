@@ -3,7 +3,7 @@ Markdown# AI Article Generator - Backend & AI Orchestration Pipeline
 This project is an AI-driven backend tool designed to process deep product research and generate structured, high-converting listicle/advertorial outlines automatically, fulfilling the core requirements of the technical assessment.
 
 ## 📹 Video Walkthrough (Loom)
-* [Insert your Loom video link here][cite: 1]
+* https://www.loom.com/share/edd7e46367d046da91b47aceebf7f665
 
 ## 🛠️ Tech Stack & Architecture
 - **Framework:** FastAPI (Python 3.11+)
