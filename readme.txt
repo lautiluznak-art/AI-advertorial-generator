@@ -19,8 +19,7 @@ Ensure you have Python 3.11+ installed.
 
 ### 2. Environment Setup
 Create a `.env` file in the root directory with your Gemini API Key:
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
+
 3. Install DependenciesBashpip install fastapi uvicorn google-genai python-dotenv
 4. Run the ServerStart the FastAPI server with a single command:  Bashuvicorn main:app --reload --port 8001
 The API will be available at http://localhost:8001.Interactive Swagger API documentation can be accessed at http://localhost:8001/docs.📡 API Endpoint UsagePOST /api/upload-researchAccepts product research data and outputs a structured article outline in JSON format.Sample Input Payload:JSON{
